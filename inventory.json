@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Ford Lincoln Sales Ltd",
-  "generated_at": "2026-11-18T14:44:50",
-  "vehicle_count": 243,
+  "generated_at": "2026-12-10T01:57:51",
+  "vehicle_count": 268,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1103,14 +1103,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford Bronco Sport Big Bendin Kelowna near West Kelowna",
-      "vin": "3FMCR9BN1TRF35788",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/9afae2197d76.html",
+      "name": "New 2026 Ford Bronco Outer Banksin Kelowna near West Kelowna",
+      "vin": "1FMDE8BH9TLB92389",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/9157f1837f04.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Bronco Sport",
+      "model": "Bronco",
       "condition": "new",
-      "price": 39415.0,
+      "price": 72225.0,
       "price_currency": "CAD"
     },
     {
@@ -1389,28 +1389,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 XLTin Kelowna near West Kelowna",
-      "vin": "1FTFW3L87TKD59673",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/288300541247.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 72960.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford F-150 Raptorin Kelowna near West Kelowna",
-      "vin": "1FTFW1RG1TFB44107",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/2a44e7969eb9.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 132957.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Ford F-150 STXin Kelowna near West Kelowna",
       "vin": "1FTEW2LP4TKF21837",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/ca47631be799.html",
@@ -1507,17 +1485,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 100395.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford F-150 Tremorin Kelowna near West Kelowna",
-      "vin": "1FTFW4L89TFC53787",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/4a6dcab57625.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 88250.0,
       "price_currency": "CAD"
     },
     {
@@ -1675,6 +1642,72 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Ford F-150 XLTin Kelowna near West Kelowna",
+      "vin": "1FTFW3L5XTKF55063",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/64e75d10742b.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 67930.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford F-150 STXin Kelowna near West Kelowna",
+      "vin": "1FTEW2LP0TKF07899",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/f5cfad7aa7e6.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 53710.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford F-150 STXin Kelowna near West Kelowna",
+      "vin": "1FTEW2LP8TKF07164",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/973ac9189241.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 53565.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford F-150 STXin Kelowna near West Kelowna",
+      "vin": "1FTEW2LP6TKF07437",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/865c92695ace.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 50425.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford F-150 STXin Kelowna near West Kelowna",
+      "vin": "1FTEW2LP7TKF07740",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/06e58a280e59.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 50425.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford F-150 STXin Kelowna near West Kelowna",
+      "vin": "1FTEW2LP9TKF08131",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/89a8229ce0e6.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 70210.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Ford Maverick XLTin Kelowna near West Kelowna",
       "vin": "3FTTW8J32TRB26836",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/bab57f789639.html",
@@ -1682,18 +1715,7 @@
       "make": "Ford",
       "model": "Maverick",
       "condition": "new",
-      "price": 45945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Maverick XLTin Kelowna near West Kelowna",
-      "vin": "3FTTW8J36TRB19324",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/314f16e3a7d0.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 48294.0,
+      "price": 43445.0,
       "price_currency": "CAD"
     },
     {
@@ -1715,7 +1737,7 @@
       "make": "Ford",
       "model": "Mustang Mach-E",
       "condition": "new",
-      "price": 53660.0,
+      "price": 53910.0,
       "price_currency": "CAD"
     },
     {
@@ -1726,7 +1748,7 @@
       "make": "Ford",
       "model": "Ranger",
       "condition": "new",
-      "price": 59965.0,
+      "price": 59465.0,
       "price_currency": "CAD"
     },
     {
@@ -1748,7 +1770,7 @@
       "make": "Ford",
       "model": "Ranger",
       "condition": "new",
-      "price": 47260.0,
+      "price": 46760.0,
       "price_currency": "CAD"
     },
     {
@@ -1782,17 +1804,6 @@
       "model": "Ranger",
       "condition": "new",
       "price": 66315.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Ranger Lariatin Kelowna near West Kelowna",
-      "vin": "1FTER4KP9TLE51735",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/98804244b9ee.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 65915.0,
       "price_currency": "CAD"
     },
     {
@@ -1903,6 +1914,50 @@
       "model": "Rangerin Kelowna near West Kelowna",
       "condition": "new",
       "price": 54710.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford Ranger XLTin Kelowna near West Kelowna",
+      "vin": "1FTER4HP7TLE69285",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/48de958d15cb.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 59300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford Ranger Lariatin Kelowna near West Kelowna",
+      "vin": "1FTER4KHXTLE69475",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/3552a63d766c.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 61415.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford Ranger XLin Kelowna near West Kelowna",
+      "vin": "1FTER4PH4TLE69352",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/376f9c765bc1.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 45690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford Ranger XLin Kelowna near West Kelowna",
+      "vin": "1FTER4PHXTLE69386",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/e6d2ad67a6c2.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 45690.0,
       "price_currency": "CAD"
     },
     {
@@ -2138,6 +2193,71 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Ford Bronco Sport Big Bendin Kelowna near West Kelowna",
+      "vin": "3FMCR9BN1VRE04198",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/0ce58181df1e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 43815.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport Badlandsin Kelowna near West Kelowna",
+      "vin": "3FMCR9DA6VRE04921",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/69adf1ed506e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 52180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport Badlandsin Kelowna near West Kelowna",
+      "vin": "3FMCR9DA6VRE04515",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/8323657fce6b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 52180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport Badlandsin Kelowna near West Kelowna",
+      "vin": "3FMCR9DA2VRE04883",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/aa5efd84f986.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 55670.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport Badlandsin Kelowna near West Kelowna",
+      "vin": "3FMCR9DAXVRE05876",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/b3e399ab63e5.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 52075.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport Badlandsin Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/df20135700a8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 55670.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Ford Explorer Tremorin Kelowna near West Kelowna",
       "vin": "1FMUK8JH3VGA07548",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/f624c9501c82.html",
@@ -2156,7 +2276,7 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "new",
-      "price": 64045.0,
+      "price": 61545.0,
       "price_currency": "CAD"
     },
     {
@@ -2167,7 +2287,7 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "new",
-      "price": 76095.0,
+      "price": 73595.0,
       "price_currency": "CAD"
     },
     {
@@ -2201,6 +2321,17 @@
       "model": "Explorerin Kelowna near West Kelowna",
       "condition": "new",
       "price": 73247.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Explorer Active 200a Pkgin Kelowna near West Kelowna",
+      "vin": "1FMUK8DHXVGA84557",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/59d78b8f8294.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 57295.0,
       "price_currency": "CAD"
     },
     {
@@ -2281,6 +2412,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Ford F-150 Tremorin Kelowna near West Kelowna",
+      "vin": "1FTFW4L88VFA07901",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/814f22c8c624.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 97145.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford F-150 Lariatin Kelowna near West Kelowna",
+      "vin": "1FTFW5LD4VFA08594",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/31df7ba1b01b.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 87465.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford F-150 Lariatin Kelowna near West Kelowna",
+      "vin": "1FTFW5LD4VFA05615",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/0d7078232740.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 95370.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Ford F-350 F350in Kelowna near West Kelowna",
       "vin": "2FT8W3BM2VBA07251",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/01badca94764.html",
@@ -2336,6 +2500,49 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Ford Maverick XLin Kelowna near West Kelowna",
+      "vin": "3FTTW8B35VRA03808",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/82fd6104e0c5.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 43795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Maverick XLTin Kelowna near West Kelowna",
+      "vin": "3FTTW8J31VRA03824",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/f8f04da05ee4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 46045.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Maverick XLTin Kelowna near West Kelowna",
+      "vin": "3FTTW8J33VRA03646",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/5bbc92aac339.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 48445.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Maverick Tremorin Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/d6fe8f5fbcf2.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 50890.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Ford Super Duty F-350 SRW Platinumin Kelowna near West Kelowna",
       "vin": "2FT8W3BM9VBA01978",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/bf7fe19f01eb.html",
@@ -2343,7 +2550,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "new",
-      "price": 140999.0,
+      "price": 137999.0,
       "price_currency": "CAD"
     },
     {
@@ -2490,6 +2697,60 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Ford Super Duty F-350 SRW Lariatin Kelowna near West Kelowna",
+      "vin": "2FT8W3BM4VBA07249",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/65e47ae80410.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 123754.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Super Duty F-350 SRW Lariatin Kelowna near West Kelowna",
+      "vin": "2FT8W3BM5VBA07034",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/633b82f5be48.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 114883.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Super Duty F-350 SRW XLin Kelowna near West Kelowna",
+      "vin": "2FT8W3BMXVBA07269",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/48db96714e19.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 93309.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Super Duty F-350 SRW XLTin Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/17788481e707.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 112539.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Super Duty F-350 SRW Platinumin Kelowna near West Kelowna",
+      "vin": "1FT8W3BM2VEC34802",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/c180b31e9e70.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 127029.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Ford Transit R2c0 T250in Kelowna near West Kelowna",
       "vin": "1FTBR2CG7VKA58881",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/df811d8c720c.html",
@@ -2509,6 +2770,17 @@
       "model": "Transit Cargo",
       "condition": "new",
       "price": 75135.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Transit Cargo Vanin Kelowna near West Kelowna",
+      "vin": "1FTBR1C88VKA49786",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/6c38af24eb82.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Transit Cargo",
+      "condition": "new",
+      "price": 68040.0,
       "price_currency": "CAD"
     }
   ]
