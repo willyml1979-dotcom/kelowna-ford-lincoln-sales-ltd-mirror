@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Ford Lincoln Sales Ltd",
-  "generated_at": "2026-12-10T01:57:51",
-  "vehicle_count": 268,
+  "generated_at": "2026-12-11T00:14:09",
+  "vehicle_count": 264,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -237,10 +237,66 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Explorer 2020 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/54c6193220de.html",
+      "condition": "new",
+      "price": 37378.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford F-150 2020 for salein Kelowna near West Kelowna",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/725d307561b0.html",
       "condition": "new",
       "price": 37995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Explorer 2022 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/0acde4a8de7b.html",
+      "condition": "new",
+      "price": 36235.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2022 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/e691ffe54da4.html",
+      "condition": "new",
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2022 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/6ed1264976f5.html",
+      "condition": "new",
+      "price": 22998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lincoln Aviator 2022 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/79f0fb07d62b.html",
+      "condition": "new",
+      "price": 48294.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lincoln Nautilus 2022 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/705b2d7d9989.html",
+      "condition": "new",
+      "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Bronco 2023 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/6539938fe812.html",
+      "condition": "new",
+      "price": 57998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2023 for salein Kelowna near West Kelowna",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/3d23aae0a610.html",
+      "condition": "new",
+      "price": 43495.0,
       "price_currency": "CAD"
     },
     {
@@ -343,17 +399,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford Explorer ",
-      "vin": "1FM5K8GC8LGB87915",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/54c6193220de.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new",
-      "price": 37378.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Ford Explorer LIMITED, 4WD, TWIN PANEL MOONROOF, HEATED/COOLED SEATS, 3 ROW SEATINGin Kelowna near West Kelowna",
       "vin": "1FMSK8FHXMGA97618",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/used/771e8e2f10c6.html",
@@ -430,39 +475,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford Escape ",
-      "vin": "1FMCU9H69NUB05663",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/c64e0ee9704e.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "new",
-      "price": 27705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford Explorer ",
-      "vin": "1FM5K8GC7NGB03800",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/0acde4a8de7b.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new",
-      "price": 40998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 ",
-      "vin": "1FTEW1EP4NFB40735",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/e691ffe54da4.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 42998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Kia Sorento LX, 2.5L, AWD, HEATED SEATS, APPLE CARPLAYin Kelowna near West Kelowna",
       "vin": "5XYRGDLCXNG083504",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/used/cee50562f051.html",
@@ -470,17 +482,6 @@
       "make": "Kia",
       "model": "Sorento",
       "condition": "used",
-      "price": 23599.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Sorento ",
-      "vin": "5XYRGDLCXNG083504",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/6ed1264976f5.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "new",
       "price": 23599.0,
       "price_currency": "CAD"
     },
@@ -506,28 +507,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Lincoln Aviator ",
-      "vin": "5LM5J7XC1NGL07020",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/79f0fb07d62b.html",
-      "year": 2022,
-      "make": "Lincoln",
-      "model": "Aviator",
-      "condition": "new",
-      "price": 48998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Lincoln Nautilus ",
-      "vin": "2LMPJ8K97NBL01165",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/705b2d7d9989.html",
-      "year": 2022,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "new",
-      "price": 33998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Chevrolet TrailBlazer RS, AWD, HEATED SEATS/STEERING WHEEL, WIRELESS CARLPLAYin Kelowna near West Kelowna",
       "vin": "KL79MUSL0PB143357",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/used/c9f74a6f595d.html",
@@ -536,17 +515,6 @@
       "model": "Trailblazer",
       "condition": "used",
       "price": 23828.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Chevrolet TrailBlazer ",
-      "vin": "KL79MUSL0PB143357",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/90e975738341.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "TrailBlazer",
-      "condition": "new",
-      "price": 25295.0,
       "price_currency": "CAD"
     },
     {
@@ -602,28 +570,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 57995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford Bronco ",
-      "vin": "1FMEE5DP3PLB28314",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/6539938fe812.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new",
-      "price": 57998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 ",
-      "vin": "1FTEW1EP8PKF19781",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/3d23aae0a610.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -1752,17 +1698,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford Ranger Lariatin Kelowna near West Kelowna",
-      "vin": "1FTER4KH1TLE54962",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/0f3581323a54.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Ranger",
-      "condition": "new",
-      "price": 59965.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Ford Ranger XLin Kelowna near West Kelowna",
       "vin": "1FTER4PH2TLE29514",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/754129a2cd43.html",
@@ -2259,17 +2194,6 @@
     },
     {
       "name": "New 2027 Ford Explorer Tremorin Kelowna near West Kelowna",
-      "vin": "1FMUK8JH3VGA07548",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/f624c9501c82.html",
-      "year": 2027,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new",
-      "price": 64645.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Ford Explorer Tremorin Kelowna near West Kelowna",
       "vin": "1FMUK8JHXVGA28042",
       "url": "https://willyml1979-dotcom.github.io/kelowna-ford-lincoln-sales-ltd-mirror/new/4922506f9765.html",
       "year": 2027,
@@ -2561,7 +2485,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "new",
-      "price": 137454.0,
+      "price": 134454.0,
       "price_currency": "CAD"
     },
     {
